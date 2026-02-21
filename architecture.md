@@ -18,7 +18,7 @@ flowchart TB
 
     subgraph shell ["Imperative Shell"]
         M["main() — orchestrator"]
-        IO["IO adapters\nnetwork, fs, clock, logging"]
+        IO["IO adapters<br>network, fs, clock, logging"]
         DB["Persistence adapters"]
     end
 
