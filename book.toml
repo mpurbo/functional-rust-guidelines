@@ -1,0 +1,19 @@
+[book]
+title = "Functional Rust: Idiomatic FP Guidelines"
+authors = ["Mohamad Purbo"]
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+git-repository-url = "https://github.com/mpurbo/functional-rust-guidelines"
+edit-url-template = "https://github.com/mpurbo/functional-rust-guidelines/edit/main/{path}"
+
+[preprocessor.mermaid]
+command = "mdbook-mermaid"
+
+[output.html.fold]
+enable = true
+level = 0
