@@ -27,10 +27,12 @@ jobs:
         run: cargo install mdbook mdbook-mermaid
 
       - name: Build
-        run: mdbook build
+        run: |
+          mdbook-mermaid install
+          mdbook build
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./book
 

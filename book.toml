@@ -10,6 +10,7 @@ build-dir = "book"
 [output.html]
 git-repository-url = "https://github.com/mpurbo/functional-rust-guidelines"
 edit-url-template = "https://github.com/mpurbo/functional-rust-guidelines/edit/main/{path}"
+additional-js = ["mermaid.min.js", "mermaid-init.js"]
 
 [preprocessor.mermaid]
 command = "mdbook-mermaid"
